@@ -21,3 +21,10 @@ foreach($results as $result) {
   echo $result->url;
 }
 ```
+
+## Direct Access to the Client
+You can get direct access to the client through ESInstance, which can be useful if a wrapper method is not available.
+```php
+$es = new ESInstance();
+$client = $es->client;
+```
