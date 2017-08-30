@@ -12,7 +12,8 @@ $es->setIndexParams('my_index_name')->createIndex();
 **Search a table index**
 ```php
 $es = new ESInstance();
-$results = $es->setTableSearchParams('table_index_name', 'index_type', ['content' => 'search term here'])->search();
+$results = $es->setTableSearchParams('table_index_name', 'index_type', ['content' => 'search term here'])
+              ->search();
 foreach($results as $result) {
   echo $result->title;
   echo $result->content;
